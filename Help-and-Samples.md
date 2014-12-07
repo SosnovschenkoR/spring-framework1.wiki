@@ -4,14 +4,12 @@
 * [Spring:@RequestMapping](http://ru.java.wikia.com/wiki/@RequestMapping)
 * [Простое Spring приложение с использованием аннотации @Autowired](http://dev-blogs.com/simple-spring-application-using-autowired-annotation/)
 * [How to build a Spring Boot application using IntelliJ IDEA](http://patrickgrimard.com/2014/08/14/how-to-build-a-spring-boot-application-using-intellij-idea/)
-
 ### Habrahabr
-[Spring Security Hello World Java Config](http://habrahabr.ru/post/226791)
-[Spring MVC — JavaConfig либо конфигурация проекта без XML файлов](http://habrahabr.ru/post/226663/)
+* [Spring Security Hello World Java Config](http://habrahabr.ru/post/226791)
+* [Spring MVC — JavaConfig либо конфигурация проекта без XML файлов](http://habrahabr.ru/post/226663/)
 ### Maven
 * [Maven download page](http://maven.apache.org/download.cgi)
 * [Maven 3 warnings about build.plugins.plugin.version](http://stackoverflow.com/questions/4123044/maven-3-warnings-about-build-plugins-plugin-version)
-
 ### One-Jar Maven Plugin
 * [The plugin repository for org.dstovall:onejar-maven-plugin:1.2.1 has moved](https://code.google.com/p/webscarab-ng/issues/detail?id=14)
 * [One-Jar Maven Plugin usage](http://onejar-maven-plugin.googlecode.com/svn/mavensite/usage.html)
