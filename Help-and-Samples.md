@@ -1,4 +1,6 @@
-[Maven download page](http://maven.apache.org/download.cgi)
+### Maven
+* [Maven download page](http://maven.apache.org/download.cgi)
+* [Maven 3 warnings about build.plugins.plugin.version](http://stackoverflow.com/questions/4123044/maven-3-warnings-about-build-plugins-plugin-version)
 
 * Настройка Spring используя application.properties [(Common application properties)](http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
 * [Spring:@Controller](http://ru.java.wikia.com/wiki/Контроллер)
