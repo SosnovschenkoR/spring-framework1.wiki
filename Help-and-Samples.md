@@ -2,14 +2,14 @@
 * [Maven download page](http://maven.apache.org/download.cgi)
 * [Maven 3 warnings about build.plugins.plugin.version](http://stackoverflow.com/questions/4123044/maven-3-warnings-about-build-plugins-plugin-version)
 
-### Spring
+## Spring
 * Настройка Spring используя application.properties [(Common application properties)](http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
 * [Spring:@Controller](http://ru.java.wikia.com/wiki/Контроллер)
 * [Spring:@RequestMapping](http://ru.java.wikia.com/wiki/@RequestMapping)
 * [Простое Spring приложение с использованием аннотации @Autowired](http://dev-blogs.com/simple-spring-application-using-autowired-annotation/)
 * [How to build a Spring Boot application using IntelliJ IDEA](http://patrickgrimard.com/2014/08/14/how-to-build-a-spring-boot-application-using-intellij-idea/)
 
-### habrahabr
+### Habrahabr
 [Spring Security Hello World Java Config](http://habrahabr.ru/post/226791)
 
 ### One-Jar Maven Plugin
