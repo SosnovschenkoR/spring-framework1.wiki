@@ -7,7 +7,7 @@
 
 ### Habrahabr
 [Spring Security Hello World Java Config](http://habrahabr.ru/post/226791)
-
+[Spring MVC — JavaConfig либо конфигурация проекта без XML файлов](http://habrahabr.ru/post/226663/)
 ### Maven
 * [Maven download page](http://maven.apache.org/download.cgi)
 * [Maven 3 warnings about build.plugins.plugin.version](http://stackoverflow.com/questions/4123044/maven-3-warnings-about-build-plugins-plugin-version)
