@@ -4,6 +4,7 @@
 * [Spring:@RequestMapping](http://ru.java.wikia.com/wiki/@RequestMapping)
 * [Простое Spring приложение с использованием аннотации @Autowired](http://dev-blogs.com/simple-spring-application-using-autowired-annotation/)
 * [How to build a Spring Boot application using IntelliJ IDEA](http://patrickgrimard.com/2014/08/14/how-to-build-a-spring-boot-application-using-intellij-idea/)
+* [spring-boot-sample-web-groovy-templates](https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-web-groovy-templates)
 
 ### Habrahabr
 * [Spring Security Hello World Java Config](http://habrahabr.ru/post/226791)
