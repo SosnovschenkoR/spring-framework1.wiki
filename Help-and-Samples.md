@@ -15,3 +15,4 @@
 ### One-Jar Maven Plugin
 * [The plugin repository for org.dstovall:onejar-maven-plugin:1.2.1 has moved](https://code.google.com/p/webscarab-ng/issues/detail?id=14)
 * [One-Jar Maven Plugin usage](http://onejar-maven-plugin.googlecode.com/svn/mavensite/usage.html)
+* [Remove verbose warning information on application load](http://stackoverflow.com/questions/3662659/one-jar-remove-verbose-warning-information-on-application-load)
