@@ -1,1 +1,1 @@
-Welcome to the spring wiki!
+[Common application properties](http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
