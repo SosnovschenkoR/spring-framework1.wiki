@@ -12,6 +12,7 @@
 ### Maven
 * [Maven download page](http://maven.apache.org/download.cgi)
 * [Maven 3 warnings about build.plugins.plugin.version](http://stackoverflow.com/questions/4123044/maven-3-warnings-about-build-plugins-plugin-version)
+
 ### One-Jar Maven Plugin
 * [The plugin repository for org.dstovall:onejar-maven-plugin:1.2.1 has moved](https://code.google.com/p/webscarab-ng/issues/detail?id=14)
 * [One-Jar Maven Plugin usage](http://onejar-maven-plugin.googlecode.com/svn/mavensite/usage.html)
