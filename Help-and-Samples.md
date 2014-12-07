@@ -1,1 +1,1 @@
-[Common application properties](http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
+Настройка Spring используя application.properties [Common application properties](http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
