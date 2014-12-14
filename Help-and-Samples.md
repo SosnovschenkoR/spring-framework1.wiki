@@ -10,6 +10,7 @@
 * [Spring Security Hello World Java Config](http://habrahabr.ru/post/226791)
 * [Spring MVC — JavaConfig либо конфигурация проекта без XML файлов](http://habrahabr.ru/post/226663/)
 * [Стоит ли использовать Spring Boot в вашем следующем проекте?](http://habrahabr.ru/post/244531/)
+* [Делаем простое веб приложение на Spring Framework MVC](http://habrahabr.ru/post/83860/)
 
 ### Maven
 * [Maven download page](http://maven.apache.org/download.cgi)
