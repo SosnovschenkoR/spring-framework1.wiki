@@ -15,7 +15,7 @@
 * [Maven download page](http://maven.apache.org/download.cgi)
 * [Maven 3 warnings about build.plugins.plugin.version](http://stackoverflow.com/questions/4123044/maven-3-warnings-about-build-plugins-plugin-version)
 * [How To Deploy Maven Based War File To Tomcat](http://www.mkyong.com/maven/how-to-deploy-maven-based-war-file-to-tomcat)
-*[Maven — автоматизация сборки проекта](http://habrahabr.ru/post/77333/)
+* [Maven — автоматизация сборки проекта](http://habrahabr.ru/post/77333/)
 
 ### One-Jar Maven Plugin
 * [The plugin repository for org.dstovall:onejar-maven-plugin:1.2.1 has moved](https://code.google.com/p/webscarab-ng/issues/detail?id=14)
