@@ -1,4 +1,15 @@
+install Oracle Java 7 (JDK and JRE)
+_sudo add-apt-repository ppa:webupd8team/java_
+_sudo apt-get update_
+_sudo apt-get install oracle-java7-installer _
+
+
+install Oracle Java 8 (JDK and JRE)
+_sudo add-apt-repository ppa:webupd8team/java_
+_sudo apt-get update_
+_sudo apt-get install oracle-java8-installer_
+
 * [ls and symlink](http://serverfault.com/questions/115856/how-to-list-symbolic-link-chains)
 
-* java folder 
+* java folder: 
 _$whereis java_
