@@ -6,14 +6,14 @@ install Oracle Java 7 (JDK and JRE)
 
 install Oracle Java 8 (JDK and JRE)
 
-   sudo add-apt-repository ppa:webupd8team/java
-   sudo apt-get update
-   sudo apt-get install oracle-java8-installer
+    sudo add-apt-repository ppa:webupd8team/java
+    sudo apt-get update
+    sudo apt-get install oracle-java8-installer
 
 switch between Java
 
-   sudo update-java-alternatives -s java-8-oracle
-   sudo update-java-alternatives -s java-7-oracle
+    sudo update-java-alternatives -s java-8-oracle
+    sudo update-java-alternatives -s java-7-oracle
 
 * [ls and symlink](http://serverfault.com/questions/115856/how-to-list-symbolic-link-chains)
 
