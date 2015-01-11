@@ -10,6 +10,8 @@ install Oracle Java 8 (JDK and JRE)
    sudo apt-get update
    sudo apt-get install oracle-java8-installer
 
+switch between Java
+
    sudo update-java-alternatives -s java-8-oracle
    sudo update-java-alternatives -s java-7-oracle
 
