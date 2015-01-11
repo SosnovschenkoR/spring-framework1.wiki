@@ -22,3 +22,4 @@ switch between Java
 * java folder: 
 _$whereis java_
 * shutdown -r now
+* https://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html#sc_InstallingSingleMode
