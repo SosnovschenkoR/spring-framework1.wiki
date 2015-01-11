@@ -16,6 +16,6 @@ switch between Java
     sudo update-java-alternatives -s java-7-oracle
 
 * [ls and symlink](http://serverfault.com/questions/115856/how-to-list-symbolic-link-chains)
-
+* ls -l java
 * java folder: 
 _$whereis java_
