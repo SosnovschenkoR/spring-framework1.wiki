@@ -15,6 +15,7 @@ switch between Java
     sudo update-java-alternatives -s java-8-oracle
     sudo update-java-alternatives -s java-7-oracle
 
+* [Установка HBase в режиме псевдо-кластера](http://www.theserverside.ru/blog/2013/10/20/ustanovka-hbase-v-rezhime-psevdo-klastera.html)
 * [ls and symlink](http://serverfault.com/questions/115856/how-to-list-symbolic-link-chains) ls -l java
 *  sudo ln -s /usr/lib/jvm/jdk1.7.0_04 /usr/lib/jvm/latest
 * .bashrc JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
