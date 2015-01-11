@@ -19,3 +19,4 @@ switch between Java
 * ls -l java
 * java folder: 
 _$whereis java_
+* shutdown -r now
