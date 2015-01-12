@@ -28,3 +28,4 @@ _$whereis java_
 * cp opentsdb/src/opentsdb.conf opentsdb/build
 * mkdir /tmp/opentsdb
 * export HBASE_HOME=/opt/hbase
+* apt-get install ant liblzo2-dev
