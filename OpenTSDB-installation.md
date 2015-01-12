@@ -23,3 +23,4 @@ switch between Java
 _$whereis java_
 * shutdown -r now
 * https://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html#sc_InstallingSingleMode
+* выполнить _apt-get install dh-autoreconf_ перед сборкой OpenTSDB
