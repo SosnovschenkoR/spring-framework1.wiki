@@ -29,5 +29,8 @@ _$whereis java_
 * mkdir /tmp/opentsdb
 * export HBASE_HOME=/opt/hbase
 * Утановить LZO
-* apt-get install ant liblzo2-dev
+* Сначала maven (apt-get install maven2)
+* apt-get install ant liblzo2-dev (ant под вопросом, т.к. дальше mvn)
+* git clone git://github.com/twitter/hadoop-lzo.git
+* mvn clean test
 * http://code.google.com/a/apache-extras.org/p/hadoop-gpl-compression/wiki/FAQ?redir=1
