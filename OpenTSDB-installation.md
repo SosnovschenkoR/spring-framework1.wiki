@@ -46,3 +46,10 @@
 * cp target/*.jar /opt/hbase/lib/native
 * cp target/hadoop-lzo-1.2.1.jar /opt/hbase/lib
 * http://code.google.com/a/apache-extras.org/p/hadoop-gpl-compression/wiki/FAQ?redir=1
+
+**opentsd.conf**
+`tsd.http.staticroot = /opt/opentsdb/build/staticroot`
+`tsd.http.cachedir = /var/tsdhbase`
+
+**Настройка и запуск**
+* ./build/tsdb tsd --config=/opt/opentsdb/build/opentsdb.conf
