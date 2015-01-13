@@ -32,8 +32,16 @@
 * JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 * HBASE_HOME=/opt/hbase
 
+**HBase**
+* wget "http://apache-mirror.rbc.ru/pub/apache/hbase/stable/hbase-0.98.9-hadoop1-bin.tar.gz"
+* tar -xzf hbase-0.98.9-hadoop1-bin.tar.gz
+
 **Сборка**
-* выполнить _apt-get install dh-autoreconf_ перед сборкой OpenTSDB
+* apt-get install git
+* apt-get install dh-autoreconf
+* git clone git://github.com/OpenTSDB/opentsdb.git
+* ./build.sh
+* make install ???
 * cp opentsdb/src/opentsdb.conf opentsdb/build
 
 **Настройка окружения**
@@ -41,10 +49,10 @@
 * Утановить LZO
 * Сначала maven (apt-get install maven)
 * apt-get install ant liblzo2-dev (ant под вопросом, т.к. дальше mvn)
-* git clone git://github.com/twitter/hadoop-lzo.git
-* mvn clean test package
-* cp target/*.jar /opt/hbase/lib/native
-* cp target/hadoop-lzo-1.2.1.jar /opt/hbase/lib
+* git clone https://github.com/twitter/hadoop-lzo.git
+* mvn clean (test) package
+* cp -a ./target/*.jar /opt/hbase/lib/native
+* cp -a ./hadoop-lzo-0.4.20-SNAPSHOT.jar /opt/hbase/lib/hadoop-lzo-0.4.20.jar
 * http://code.google.com/a/apache-extras.org/p/hadoop-gpl-compression/wiki/FAQ?redir=1
 
 **opentsd.conf**
@@ -53,5 +61,8 @@
     tsd.storage.hbase.zk_quorum = 172.16.1.47:2181
 
 **Настройка и запуск**
+* export HBASE_HOME=/opt/hbase
+* cd /opt/opentsdb
+* ./src/create_table.sh
 * ./build/tsdb tsd --config=/opt/opentsdb/build/opentsdb.conf
 * ./build/tsdb tsd --port=4242 --staticroot=build/staticroot --cachedir=/var/tsdhbase --zkquorum=localhost:2181
