@@ -48,8 +48,10 @@
 * http://code.google.com/a/apache-extras.org/p/hadoop-gpl-compression/wiki/FAQ?redir=1
 
 **opentsd.conf**
-`tsd.http.staticroot = /opt/opentsdb/build/staticroot`
-`tsd.http.cachedir = /var/tsdhbase`
+    tsd.http.staticroot = /opt/opentsdb/build/staticroot
+    tsd.http.cachedir = /var/tsdhbase
+    tsd.storage.hbase.zk_quorum = 172.16.1.47:2181
 
 **Настройка и запуск**
 * ./build/tsdb tsd --config=/opt/opentsdb/build/opentsdb.conf
+* ./build/tsdb tsd --port=4242 --staticroot=build/staticroot --cachedir=/var/tsdhbase --zkquorum=localhost:2181
