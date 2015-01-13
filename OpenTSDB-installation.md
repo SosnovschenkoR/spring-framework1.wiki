@@ -6,7 +6,7 @@
 * shutdown -r now
 * https://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html#sc_InstallingSingleMode
 
-# install Oracle Java 7 (JDK and JRE)
+### install Oracle Java 7 (JDK and JRE)
 
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
