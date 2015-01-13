@@ -22,6 +22,7 @@
     sudo update-java-alternatives -s java-8-oracle
     sudo update-java-alternatives -s java-7-oracle
 
+**Добавить в _bashrc_**
 * .bashrc JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")
 * export HBASE_HOME=/opt/hbase
 
