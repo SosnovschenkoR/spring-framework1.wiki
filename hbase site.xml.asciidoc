@@ -14,7 +14,6 @@
     <name>hbase.regionserver.dns.interface</name>
     <value>lo</value>
   </property>
-
   <property>
     <name>io.compression.codecs</name>
     <value>
