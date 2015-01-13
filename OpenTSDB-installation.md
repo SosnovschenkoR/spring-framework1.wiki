@@ -3,7 +3,6 @@
 * [ls and symlink](http://serverfault.com/questions/115856/how-to-list-symbolic-link-chains) ls -l java
 *  sudo ln -s /usr/lib/jvm/jdk1.7.0_04 /usr/lib/jvm/latest
 * java folder: _$whereis java_
-* shutdown -r now
 * https://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html#sc_InstallingSingleMode
 
 **install Oracle Java 7 (JDK and JRE)**
