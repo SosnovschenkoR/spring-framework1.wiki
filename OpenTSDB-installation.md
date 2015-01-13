@@ -1,6 +1,7 @@
 * [Установка HBase в режиме псевдо-кластера](http://www.theserverside.ru/blog/2013/10/20/ustanovka-hbase-v-rezhime-psevdo-klastera.html)
 * [HBase Shell commands](http://wiki.apache.org/hadoop/Hbase/Shell)
 * [ZooKeeper Getting Started Guide](https://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html#sc_InstallingSingleMode)
+* [Setup HBase](http://opentsdb.net/setup-hbase.html)
 * [ls and symlink](http://serverfault.com/questions/115856/how-to-list-symbolic-link-chains) ls -l java
 * [opentsdb-docker](https://github.com/PeterGrace/opentsdb-docker/blob/master/Dockerfile)
 * [Install Hadoop eco-system singlemode](http://wiki.korotkin.co.il/learn/bigdata/install_hadoop_eco_system_single_mode)
