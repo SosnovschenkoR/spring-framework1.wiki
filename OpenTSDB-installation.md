@@ -1,7 +1,10 @@
 * [Установка HBase в режиме псевдо-кластера](http://www.theserverside.ru/blog/2013/10/20/ustanovka-hbase-v-rezhime-psevdo-klastera.html)
 * [HBase Shell commands](http://wiki.apache.org/hadoop/Hbase/Shell)
+* [Installing Apache HBase on Ubuntu for Standalone Mode](https://archanaschangale.wordpress.com/2013/08/29/installing-apache-hbase-on-ubuntu-for-standalone-mode)
 * [ZooKeeper Getting Started Guide](https://zookeeper.apache.org/doc/r3.1.2/zookeeperStarted.html#sc_InstallingSingleMode)
 * [Setup HBase](http://opentsdb.net/setup-hbase.html)
+* [OpenTSDB: HTTP API](http://opentsdb.net/docs/build/html/api_http/config.html)
+* [OpenTSDB: Configuration](http://opentsdb.net/docs/build/html/user_guide/configuration.html)
 * [ls and symlink](http://serverfault.com/questions/115856/how-to-list-symbolic-link-chains) ls -l java
 * [opentsdb-docker](https://github.com/PeterGrace/opentsdb-docker/blob/master/Dockerfile)
 * [Install Hadoop eco-system singlemode](http://wiki.korotkin.co.il/learn/bigdata/install_hadoop_eco_system_single_mode)
@@ -40,4 +43,6 @@
 * apt-get install ant liblzo2-dev (ant под вопросом, т.к. дальше mvn)
 * git clone git://github.com/twitter/hadoop-lzo.git
 * mvn clean test package
+* cp target/*.jar /opt/hbase/lib/native
+* cp target/hadoop-lzo-1.2.1.jar /opt/hbase/lib
 * http://code.google.com/a/apache-extras.org/p/hadoop-gpl-compression/wiki/FAQ?redir=1
