@@ -38,5 +38,5 @@
 * Сначала maven (apt-get install maven)
 * apt-get install ant liblzo2-dev (ant под вопросом, т.к. дальше mvn)
 * git clone git://github.com/twitter/hadoop-lzo.git
-* mvn clean test
+* mvn clean test package
 * http://code.google.com/a/apache-extras.org/p/hadoop-gpl-compression/wiki/FAQ?redir=1
