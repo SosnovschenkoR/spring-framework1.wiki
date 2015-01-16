@@ -54,6 +54,7 @@
 * cp -a ./target/*.jar /opt/hbase/lib/native
 * cp -a ./hadoop-lzo-0.4.20-SNAPSHOT.jar /opt/hbase/lib/hadoop-lzo-0.4.20.jar
 * http://code.google.com/a/apache-extras.org/p/hadoop-gpl-compression/wiki/FAQ?redir=1
+* apt-get install gnuplot
 
 **opentsd.conf**
     tsd.http.staticroot = /opt/opentsdb/build/staticroot
