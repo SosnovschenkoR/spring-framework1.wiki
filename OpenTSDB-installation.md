@@ -10,6 +10,7 @@
 * [Install Hadoop eco-system singlemode](http://wiki.korotkin.co.il/learn/bigdata/install_hadoop_eco_system_single_mode)
 * sudo ln -s /usr/lib/jvm/jdk1.7.0_04 /usr/lib/jvm/latest
 * java folder: _$whereis java_
+* [How to delete metric] https://github.com/OpenTSDB/opentsdb/issues/337
 
 **install Oracle Java 7 (JDK and JRE)**
 
