@@ -12,6 +12,7 @@
 * java folder: _$whereis java_
 * [How to delete metric](https://github.com/OpenTSDB/opentsdb/issues/337)
 * [How to remove (out of order)data from opentsdb](https://groups.google.com/forum/#!topic/opentsdb/mxIGSVn-BKo)
+
 **install Oracle Java 7 (JDK and JRE)**
 
     sudo add-apt-repository ppa:webupd8team/java
