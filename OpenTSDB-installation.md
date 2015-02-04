@@ -12,6 +12,8 @@
 * java folder: _$whereis java_
 * [How to delete metric](https://github.com/OpenTSDB/opentsdb/issues/337)
 * [How to remove (out of order)data from opentsdb](https://groups.google.com/forum/#!topic/opentsdb/mxIGSVn-BKo)
+* [IBM General HBase tuning](http://www-01.ibm.com/support/knowledgecenter/SSPT3X_2.1.2/com.ibm.swg.im.infosphere.biginsights.analyze.doc/doc/bigsql_gentune.html)
+* [Tuning Java Garbage Collection for HBase](https://software.intel.com/en-us/blogs/2014/06/18/part-1-tuning-java-garbage-collection-for-hbase)
 
 **install Oracle Java 7 (JDK and JRE)**
 
